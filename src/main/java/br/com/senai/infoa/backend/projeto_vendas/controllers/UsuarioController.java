@@ -12,7 +12,7 @@ import br.com.senai.infoa.backend.projeto_vendas.services.UsuarioService;
 
 
 @RestController 
-@RequestMapping ("/usuarios")
+@RequestMapping("/usuarios")
 public class UsuarioController {
 
     @Autowired 
