@@ -1,4 +1,4 @@
-package main.java.br.com.senai.infoa.backend.configs;
+package br.com.senai.infoa.backend.projeto_vendas.configs;
 import org.springframework.context.annotation.Configuration;
 
 import io.swagger.v3.oas.annotations.OpenAPIDefinition;

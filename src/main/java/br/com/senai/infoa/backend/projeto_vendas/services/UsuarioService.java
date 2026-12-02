@@ -1,10 +1,10 @@
-package br.com.senai.infoa.backend.services;
+package br.com.senai.infoa.backend.projeto_vendas.services;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
-import br.com.senai.infoa.backend.models.Usuario;
-import br.com.senai.infoa.backend.repositories.UsuarioRepository;
+import br.com.senai.infoa.backend.projeto_vendas.models.Usuario;
+import br.com.senai.infoa.backend.projeto_vendas.repositories.UsuarioRepository;
 
 
 @Service 

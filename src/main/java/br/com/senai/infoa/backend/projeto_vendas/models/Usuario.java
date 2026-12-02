@@ -1,4 +1,4 @@
-package br.com.senai.infoa.backend.models;
+package br.com.senai.infoa.backend.projeto_vendas.models;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
